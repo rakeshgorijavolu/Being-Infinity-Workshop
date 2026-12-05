@@ -1,0 +1,17 @@
+header{
+    text-align:center;
+}
+#card{
+    margin: 50px auto 0;
+    border:2px solid black;
+    text-align: center;
+    border-radius: 5%;
+    width:fit-content;
+    padding: 10px;
+}
+#female{
+    display: none;
+}
+button{
+    margin:10px;
+}
