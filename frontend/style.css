@@ -18,6 +18,8 @@ button{
 #navbar{
     background-color: lightcoral;
     height: 40px;
+    border:2px solid black;
+    padding-top: 10px;
 }
 a{
     margin: 10px;
